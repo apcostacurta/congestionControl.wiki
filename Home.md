@@ -30,3 +30,6 @@ https://manpages.debian.org/testing/mahimahi/mm-webrecord.1.en.html
 http://mahimahi.mit.edu/mahimahi_atc.pdf
 http://mahimahi.mit.edu/#contact
 https://web.stanford.edu/class/cs244/pa1.html
+http://wiki.foz.ifpr.edu.br/wiki/index.php/Protocolo_TCP
+https://www.oficinadanet.com.br/artigo/968/controle_de_congestionamento
+https://en.wikipedia.org/wiki/Additive_increase/multiplicative_decrease
