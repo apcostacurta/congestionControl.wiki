@@ -1,29 +1,29 @@
 # 1. Exercício de aquecimento A: 
-  a. Variação do tamanho da janela fixa editando a constante 'the_windows_size' do controller.cc. 
+## a. Variação do tamanho da janela fixa editando a constante 'the_windows_size' do controller.cc. 
 Foi realizada a variação da janela iniciando com os valores 50, 20, 80. Como foi verificado que o melhor valor (throughput / delay) foi o valor 20, foram testados os valores 10 e 30, verificando que o valor 10 ainda apresentou um melhor valor porem o 30 ficou com um valor acima de 10, por isso foi decidido realizar mais alguns testes com valores entre 30 e 50. 
 Foram testados na sequencia os valores 35, 40, 15, 14, 95, chegando a conclusão que 15 e 14 foram os melhores valores. Na sequencia foi testado os valores 5, 13 e 12, verificado que o 13 ficou com melhor valor. 
 Podem ser visualizadas a execuções no arquivo : results.tar.gz
   
-b. Gráfico 2D de taxa de transferência versus um atraso no sinal com percentil de 95 com os valores médios das variações da janela fixa. 
+## b. Gráfico 2D de taxa de transferência versus um atraso no sinal com percentil de 95 com os valores médios das variações da janela fixa. 
 Foi colocado no gráfico todas as janelas testadas, porem apenas a primeira execução. A tabela com valores executados podem ser visualizada no arquivo: out-formatado.csv; o gráfico no arquivo: PREFIX_TRACE.png
 
-c. Qual é o melhor tamanho de janela única que você pode encontrar para maximizar a potência (taxa de transferência/atraso)?
+## c. Qual é o melhor tamanho de janela única que você pode encontrar para maximizar a potência (taxa de transferência/atraso)?
 A melhor janela com (thoughput/delay) igual ou superior a 12,54 foi o valor the_windows_size =13. Conforme mencionado no item a. 
 
-d. Quão repetíveis são as medições feitas com o mesmo tamanho de janela em várias execuções?
+## d. Quão repetíveis são as medições feitas com o mesmo tamanho de janela em várias execuções?
 Para confirmar os valores foram executadas com os mesmos valores de the_windows_size no minimo 4 vezes. As variações foram pequenas. Podem ser visualizadas a execuções no arquivo : out.tsv
 
-e. Site do ranking:
+## e. Site do ranking:
 http://cs344g.keithw.org/report/?costacurta-1540944921-oghaenie 
 
 # 2. Exercício de aquecimento B 
-a. Implemente um esquema AIMD simples semelhante à fase de prevenção de congestionamento do TCP. 
+## a. Implemente um esquema AIMD simples semelhante à fase de prevenção de congestionamento do TCP. 
 Foi alterado o arquivo Controller.cc e Controller.hh
 
-b. Quão bem isso funciona? 
+## b. Quão bem isso funciona? 
 Com a implementação da prevenção de congestionamento o Throughput/delay aumento de ~12 para ~31.
 
-c. Quais constantes você escolheu?
+## c. Quais constantes você escolheu?
 Foram incluídas as variáveis abaixo:
 past_delay_ -> guarda os últimos 10 valores do delay, calculado pelo timestamp_ack - send_timestamp_aked.
 window_size -> Tamanho da janela iniciam em 50, é diminuído caso o delay seja maior que ? ou aumentado caso o avg_Delay seja menor ?
