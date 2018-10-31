@@ -16,7 +16,12 @@ Para confirmar os valores foram executadas com os mesmos valores de the_windows_
 e. Site do ranking:
 http://cs344g.keithw.org/report/?costacurta-1540944921-oghaenie 
 
-2.
+2. Exercício de aquecimento B 
+a. Implemente um esquema AIMD simples semelhante à fase de prevenção de congestionamento do TCP. 
+
+b. Quão bem isso funciona? 
+
+c. Quais constantes você escolheu?
 
 
 
