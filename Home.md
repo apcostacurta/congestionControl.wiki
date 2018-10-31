@@ -18,10 +18,15 @@ http://cs344g.keithw.org/report/?costacurta-1540944921-oghaenie
 
 2. Exercício de aquecimento B 
 a. Implemente um esquema AIMD simples semelhante à fase de prevenção de congestionamento do TCP. 
+Foi alterado o arquivo Controller.cc e Controller.hh
 
 b. Quão bem isso funciona? 
+Com a implementação da prevenção de congestionamento o Throughput/delay aumento de ~12 para ~31.
 
 c. Quais constantes você escolheu?
+Foram incluídas as variáveis abaixo:
+past_delay_ -> guarda os últimos 10 valores do delay, calculado pelo timestamp_ack - send_timestamp_aked.
+window_size -> Tamanho da janela iniciam em 50, é diminuído caso o delay seja maior que ? ou aumentado caso o avg_Delay seja menor ?
 
 
 
