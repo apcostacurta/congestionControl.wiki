@@ -1,7 +1,8 @@
 # 1. Exercício de aquecimento A: 
 ## a. Variação do tamanho da janela fixa editando a constante 'the_windows_size' do controller.cc. 
-Foi realizada a variação da janela iniciando com os valores 50, 20, 80. Como foi verificado que o melhor valor (throughput / delay) foi o valor 20, foram testados os valores 10 e 30, verificando que o valor 10 ainda apresentou um melhor valor porem o 30 ficou com um valor acima de 10, por isso foi decidido realizar mais alguns testes com valores entre 30 e 50. 
-Foram testados na sequencia os valores 35, 40, 15, 14, 95, chegando a conclusão que 15 e 14 foram os melhores valores. Na sequencia foi testado os valores 5, 13 e 12, verificado que o 13 ficou com melhor valor. 
+Foi realizada a variação do tamanho da janela iniciando com os valores 50, 20, 80. 
+Analisando os resultados o melhor valor (throughput / delay) foi a o tamanho da janela 20, foram testados os valores de janela 10 e 30, após execuções percebeu-se que o valor de janela 10 ainda apresentou um melhor valor porem o valor de janela 30 ficou com um valor (throughput/delay) maior que 10, por isso foi decidido realizar mais alguns testes com valores entre 30 e 50. 
+Foram testados na sequencia os valores de janela 35, 40, 15, 14, 95. Foi percebido que os tamanhos de janela 15 e 14 foram os melhores valores. Na sequencia foi testado os valores 5, 13 e 12, e então foi concluido que o tamanho de janela 13 ficou com melhor valor de (throughput/delay). 
 Podem ser visualizadas a execuções no arquivo : results.tar.gz
   
 ## b. Gráfico 2D de taxa de transferência versus um atraso no sinal com percentil de 95 com os valores médios das variações da janela fixa. 
@@ -21,7 +22,7 @@ http://cs344g.keithw.org/report/?costacurta-1540944921-oghaenie
 Foi alterado o arquivo Controller.cc e Controller.hh
 
 ## b. Quão bem isso funciona? 
-Com a implementação da prevenção de congestionamento o Throughput/delay aumento de ~12 para ~31.
+Com a implementação da prevenção de congestionamento o Throughput/delay aumentou de ~12 para ~31.
 
 ## c. Quais constantes você escolheu?
 Foram incluídas as variáveis abaixo:
