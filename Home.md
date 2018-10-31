@@ -2,7 +2,7 @@
 a. Variação do tamanho da janela fixa editando a constante 'the_windows_size' do controller.cc. 
 Foi realizada a variação da janela iniciando com os valores 50, 20, 80. Como foi verificado que o melhor valor (throughput / delay) foi o valor 20, foram testados os valores 10 e 30, verificando que o valor 10 ainda apresentou um melhor valor porem o 30 ficou com um valor acima de 10, por isso foi decidido realizar mais alguns testes com valores entre 30 e 50. 
 Foram testados na sequencia os valores 35, 40, 15, 14, 95, chegando a conclusão que 15 e 14 foram os melhores valores. Na sequencia foi testado os valores 5, 13 e 12, verificado que o 13 ficou com melhor valor. 
-Podem ser visualizadas a execuções no arquivo : out.tsv
+Podem ser visualizadas a execuções no arquivo : results.tar.gz
   
 b. Gráfico 2D de taxa de transferência versus um atraso no sinal com percentil de 95 com os valores médios das variações da janela fixa. 
 Foi colocado no gráfico todas as janelas testadas, porem apenas a primeira execução. A tabela com valores executados podem ser visualizada no arquivo: out-formatado.csv; o gráfico no arquivo: PREFIX_TRACE.png
