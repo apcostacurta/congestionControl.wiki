@@ -22,9 +22,12 @@ http://cs344g.keithw.org/report/?costacurta-1540944921-oghaenie
 Foi alterado o arquivo Controller.cc e Controller.hh
 
 ## b. Quão bem isso funciona? 
-Com a implementação da prevenção de congestionamento o Throughput/delay aumentou de ~12 para ~31.
+Com a implementação da prevenção de congestionamento o Throughput/delay aumentou de ~12 para ??.
 
 ## c. Quais constantes você escolheu?
+
+# 3.• Exercício D
+
 Foram incluídas as variáveis abaixo:
 past_delay_ -> guarda os últimos 10 valores do delay, calculado pelo timestamp_ack - send_timestamp_aked.
 window_size -> Tamanho da janela iniciam em 50, é diminuído caso o delay seja maior que ? ou aumentado caso o avg_Delay seja menor ?
@@ -36,6 +39,7 @@ window_size -> Tamanho da janela iniciam em 50, é diminuído caso o delay seja 
 REFERENCIAS:
 
 https://github.com/jlzhao27/congestionControl
+https://github.com/gabbifish/cs244-congestion-control
 https://github.com/dmetaxak/cs244pa3
 https://manpages.debian.org/testing/mahimahi/mm-webrecord.1.en.html
 http://mahimahi.mit.edu/mahimahi_atc.pdf
