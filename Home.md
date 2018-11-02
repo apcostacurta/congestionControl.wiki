@@ -19,17 +19,17 @@ http://cs344g.keithw.org/report/?costacurta-1540944921-oghaenie
 
 # 2. Exercício de aquecimento B 
 ## a. Implemente um esquema AIMD simples semelhante à fase de prevenção de congestionamento do TCP. 
-Foi alterado o arquivo Controller.cc e Controller.hh
+Foi alterado o arquivo Controller.cc e Controller.hh esta no arquivo EXERCCIO_B-Controller.tar.gz
 
 ## b. Quão bem isso funciona? 
-Com a implementação da prevenção de congestionamento o Throughput/delay aumentou de ~12 para ??.
+Com a implementação da prevenção de congestionamento o Throughput/delay dimunuiu de ~12 para ~4. Em algums momentos o RTT sobe muito e demora para baixar.
 
 ## c. Quais constantes você escolheu?
-const unsigned int ADD_INCREASE = 1.0;
-const float MULT_DECREASE = 0.5;
-const int MAX_WINDOW = 140;
+ADD_INCREASE = 1.0;
+MULT_DECREASE = 0.5;
+MAX_WINDOW = 140;
 
-# 3.• Exercício D
+# 3. Exercício D
 
 Foram incluídas as variáveis abaixo:
 past_delay_ -> guarda os últimos 10 valores do delay, calculado pelo timestamp_ack - send_timestamp_aked.
