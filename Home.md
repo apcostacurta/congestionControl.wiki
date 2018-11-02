@@ -25,7 +25,9 @@ Foi alterado o arquivo Controller.cc e Controller.hh
 Com a implementação da prevenção de congestionamento o Throughput/delay aumentou de ~12 para ??.
 
 ## c. Quais constantes você escolheu?
-REA
+const unsigned int ADD_INCREASE = 1.0;
+const float MULT_DECREASE = 0.5;
+const int MAX_WINDOW = 140;
 
 # 3.• Exercício D
 
