@@ -25,6 +25,7 @@ Foi alterado o arquivo Controller.cc e Controller.hh
 Com a implementação da prevenção de congestionamento o Throughput/delay aumentou de ~12 para ??.
 
 ## c. Quais constantes você escolheu?
+REA
 
 # 3.• Exercício D
 
