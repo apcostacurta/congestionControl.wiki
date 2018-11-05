@@ -31,16 +31,11 @@ MAX_WINDOW = 140;
 
 # 3. Exercício D
 
-Abordagens na tentativa de maximizar a potência (compare com os resultados dos demais colegas da sala e tente melhorar).
-Decisôes importantes que você teve que tomar e como você as fez. Inclua gráficos ilustrativos com os resultados.
+Tentativa de maximizar a potência.
 Foram definidas as seguintes variáveis:
 past_delay_ -> guarda os últimos 10 valores do delay, calculado pelo timestamp_ack - send_timestamp_aked.
 window_size -> Tamanho da janela iniciam em 50, é diminuído caso o delay seja maior que 115 ou aumentado caso o avg_Delay seja menor 60
-
-
-
-
-
+Gerado um gráfico com as execuções realizadas até chegar nos parâmetros acima que resultaram em Throughput/delay ~33.
 
 REFERENCIAS:
 
